@@ -4,7 +4,7 @@ The redesign follows the dark, monochrome academic presentation of https://donah
 
 ## Preview and maintain
 
-Open `index.html` directly in a browser. There is no dependency installation or server requirement. Core content, contact links, and all 21 publications are prerendered and work without JavaScript. Theme switching, motion controls, badge interaction, gallery controls, publication dialogs, and search are progressive enhancements.
+Open `index.html` directly in a browser. There is no dependency installation or server requirement. Core content, contact links, and all 24 publications are prerendered and work without JavaScript. Theme switching, motion controls, badge interaction, gallery controls, publication dialogs, and search are progressive enhancements.
 
 Edit `content/profile.json` for academic metadata, `scripts/homepage.template.html` for prose and structure, and `assets/homepage/style.css` / `main.js` for presentation and behavior. From this redesign directory, run:
 
@@ -85,3 +85,9 @@ Name canvases now paint the idle lettering immediately after each layout, includ
 - Updated DARC to KDD 2027 following the author's latest publication list, and REAS-Det to its published Journal of Agriculture and Food Research 2026 version.
 - The current homepage contains 21 publication rows and 11 selected cards. Earlier verification notes above describe the November version.
 - Preserved the existing visual design and previous publications; no citation metrics were added.
+
+## Complete publication audit — 2026-12-09
+
+- Checked all 24 rows of the author's fully expanded Google Scholar profile, with its load-more button disabled, rather than relying on the first 20 entries.
+- Added Which World-Model Errors Matter for Training Language Agents?, Lightweight Tool Probing, and Verify by Doing, with complete arXiv author lists and paper links.
+- Verified a one-to-one title match between the full Scholar list and all 24 website publications. The displayed count is generated from the actual publication list.

@@ -44,6 +44,24 @@
       ]
     },
     {
+      "date": "2026.11",
+      "text": "New work on world-model feedback, lightweight tool probing, and self-verifying agents.",
+      "links": [
+        {
+          "label": "World-Model Errors",
+          "url": "https://arxiv.org/abs/2611.36982"
+        },
+        {
+          "label": "Lightweight Tool Probing",
+          "url": "https://arxiv.org/abs/2611.36974"
+        },
+        {
+          "label": "Verify by Doing",
+          "url": "https://arxiv.org/abs/2611.15276"
+        }
+      ]
+    },
+    {
       "date": "2026.10",
       "text": "Released ViSS and ChronoReplay, exploring supervision and evidence access for streaming video intelligence.",
       "links": [
@@ -208,6 +226,42 @@
       "paper": "https://arxiv.org/abs/2611.41228",
       "image_source": "https://arxiv.org/html/2611.41228v1",
       "image_figure": 2
+    },
+    {
+      "id": "world-model-errors",
+      "short": "World-Model Errors",
+      "title": "Which World-Model Errors Matter for Training Language Agents?",
+      "authors": "Yuchen Mao, Zhihao Wen, Yiwen Zhao, Sijie Dong, Yimin Wang, Pan Wang, Hang Wang, Yitong Lin, Yihao Hu, Jiang-Ming Yang, Wei Wu",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "category": "agents",
+      "selected": false,
+      "description": "Allocating real-environment checks by their expected effect on group-relative learning signals.",
+      "paper": "https://arxiv.org/abs/2611.36982"
+    },
+    {
+      "id": "lightweight-tool-probing",
+      "short": "Lightweight Tool Probing",
+      "title": "Lightweight Tool Probing: Showing LLM Agents What Their Tools Return",
+      "authors": "Yuchen Mao, Zhihao Wen, Yiwen Zhao, Sijie Dong, Yuanyuan Shi, Yimin Wang, Pan Wang, Hang Wang, Yitong Lin, Yihao Hu, Jiang-Ming Yang, Wei Wu",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "category": "agents",
+      "selected": false,
+      "description": "Probing tools once in a sandbox and retrieving observed responses to improve agent execution without parameter updates.",
+      "paper": "https://arxiv.org/abs/2611.36974"
+    },
+    {
+      "id": "verify-by-doing",
+      "short": "Verify by Doing",
+      "title": "Verify by Doing: Co-Evolving Agent Execution and Evaluation without External Feedback",
+      "authors": "Yitong Lin, Jianda Chen, Yihao Hu, Pan Wang, Hang Wang, Zhihao Wen, Xiaoxue Ren, Wei Wu",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "category": "agents",
+      "selected": false,
+      "description": "Co-evolving execution and active verification harnesses from observable evidence without external feedback or weight updates.",
+      "paper": "https://arxiv.org/abs/2611.15276"
     },
     {
       "id": "trajectory2gym",
@@ -475,5 +529,5 @@
       "date": "2025"
     }
   ],
-  "build_id": "20261208T115032Z-papers-dec08"
+  "build_id": "20261208T160208Z-scholar-complete"
 }
