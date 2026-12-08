@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#101114">
-  <meta name="homepage-build" content="20261121T052604Z-bf2fef65cb">
+  <meta name="homepage-build" content="20261208T115032Z-papers-dec08">
   <title>Yihao Hu · Agents & Multimodal Intelligence</title>
   <meta name="description" content="Yihao Hu (胡益豪), Ph.D. student at Westlake University. Research in world models, agentic reinforcement learning, video reasoning, multimodal AI, and AI agents.">
   <link rel="canonical" href="https://yihaohu0118.github.io/">
@@ -20,10 +20,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" href="assets/homepage/fonts/WorkingSheet-Hand.ttf" as="font" type="font/ttf" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/homepage/style.css?v=20261121T052604Z-bf2fef65cb">
+  <link rel="stylesheet" href="assets/homepage/style.css?v=20261208T115032Z-papers-dec08">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Yihao Hu", "alternateName": "胡益豪", "url": "https://yihaohu0118.github.io/", "image": "assets/homepage/portrait.png", "email": "mistletoehyh@gmail.com", "jobTitle": "Ph.D. Student in Artificial Intelligence", "affiliation": {"@type": "CollegeOrUniversity", "name": "Westlake University"}, "sameAs": ["https://github.com/yihaohu0118", "https://scholar.google.com/citations?user=2DGvhe8AAAAJ&hl=en"], "knowsAbout": ["World Models", "Agentic RL", "Video Reasoning", "Multimodal AI", "AI Agents"]}</script>
-  <script src="assets/homepage/name-interaction.js?v=20261121T052604Z-bf2fef65cb" defer></script>
-  <script src="assets/homepage/main.js?v=20261121T052604Z-bf2fef65cb" defer></script>
+  <script src="assets/homepage/name-interaction.js?v=20261208T115032Z-papers-dec08" defer></script>
+  <script src="assets/homepage/main.js?v=20261208T115032Z-papers-dec08" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -80,7 +80,9 @@
     </section>
     <section class="news-section section-shell" id="news" aria-labelledby="news-title">
       <div class="section-heading"><h2 id="news-title">News<span class="heading-spark" aria-hidden="true">✳</span></h2><span class="section-aside">A few recent updates</span></div>
-      <div class="news-window" tabindex="0" role="region" aria-label="Research news; scroll for earlier updates"><ul class="news-list"><li><time datetime="2026-10">2026.10</time><div>Released ViSS and ChronoReplay, exploring supervision and evidence access for streaming video intelligence. <span class="news-links"><a href="https://yihaohu0118.github.io/ViSS/" target="_blank" rel="noopener noreferrer">ViSS</a> <a href="https://yihaohu0118.github.io/ChronoReplay/" target="_blank" rel="noopener noreferrer">ChronoReplay</a></span></div></li>
+      <div class="news-window" tabindex="0" role="region" aria-label="Research news; scroll for earlier updates"><ul class="news-list"><li><time datetime="2026-12">2026.12</time><div>Released our survey of agent skill synthesis, covering knowledge sources, synthesis operations, and continual skill evolution. <span class="news-links"><a href="https://www.preprints.org/manuscript/202612.0550" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://github.com/ant-intl/Awsome-Skill-Synthesis" target="_blank" rel="noopener noreferrer">Resources</a></span></div></li>
+<li><time datetime="2026-11">2026.11</time><div>Released WorldCompiler and WorldIDE, studying persistent and relational world state for video understanding. <span class="news-links"><a href="https://arxiv.org/abs/2611.41237" target="_blank" rel="noopener noreferrer">WorldCompiler</a> <a href="https://arxiv.org/abs/2611.41228" target="_blank" rel="noopener noreferrer">WorldIDE</a></span></div></li>
+<li><time datetime="2026-10">2026.10</time><div>Released ViSS and ChronoReplay, exploring supervision and evidence access for streaming video intelligence. <span class="news-links"><a href="https://yihaohu0118.github.io/ViSS/" target="_blank" rel="noopener noreferrer">ViSS</a> <a href="https://yihaohu0118.github.io/ChronoReplay/" target="_blank" rel="noopener noreferrer">ChronoReplay</a></span></div></li>
 <li><time datetime="2026-10">2026.10</time><div>Released Trajectory2Gym: decision-grounded interaction synthesis for tool-use agents. <span class="news-links"><a href="https://yihaohu0118.github.io/Trajectory2Gym/" target="_blank" rel="noopener noreferrer">Project</a></span></div></li>
 <li><time datetime="2026-10">2026.10</time><div>Released UltraText Bench, a bilingual benchmark for visual text rendering in image generation. <span class="news-links"><a href="https://arxiv.org/abs/2610.09823" target="_blank" rel="noopener noreferrer">Paper</a></span></div></li>
 <li><time datetime="2026-09">2026.09</time><div>Started my Ph.D. in Artificial Intelligence at Westlake University. <span class="news-links"></span></div></li>
@@ -122,7 +124,33 @@
       <div class="section-shell">
         <div class="section-heading"><div><h2 id="publications-title">Selected Publications<span class="heading-spark small-spark" aria-hidden="true">✦</span></h2><p class="section-description">A collection of ideas, experiments, and things I've built.</p></div><div class="deck-controls js-only"><button type="button" data-deck="previous" aria-label="Previous publications">Previous</button><button type="button" data-deck="next" aria-label="Next publications">Next</button></div></div>
       </div>
-      <div class="deck-shell"><div class="publication-deck" tabindex="0" role="region" aria-label="Selected publications; scroll horizontally to explore"><article class="paper-card" data-paper="trajectory2gym" data-category="agents">
+      <div class="deck-shell"><div class="publication-deck" tabindex="0" role="region" aria-label="Selected publications; scroll horizontally to explore"><article class="paper-card" data-paper="worldcompiler" data-category="multimodal">
+      <div class="paper-topline"><span class="venue">arXiv 2026</span><span class="paper-category">multimodal</span></div>
+      <button class="paper-image" type="button" data-expand aria-label="Enlarge WorldCompiler">
+        <img src="assets/homepage/figures/worldcompiler-arxiv.png" alt="WorldCompiler: research overview" width="720" height="440" loading="lazy" decoding="async">
+        <span class="image-caption">Research overview</span><span class="expand-label">Explore</span>
+      </button>
+      <div class="paper-body"><p class="paper-short">WorldCompiler</p>
+        <h3><a href="https://arxiv.org/abs/2611.41237" target="_blank" rel="noopener noreferrer">WorldCompiler: Learn What the View Shows, Execute How the World Changes</a></h3>
+        <p class="paper-authors"><strong>Yihao Hu</strong>, Yitong Lin, Pan Wang, Deyuan Liu, Hang Wang, Xianglong Zeng, Mingda Wan, Yongqi Tong, Jiang-Ming Yang, Wei Wu, Zhihao Wen</p>
+        <p class="paper-description">Separating visual perception from executable state updates to maintain persistent world state for streaming video understanding.</p>
+        <div class="paper-links"><a href="https://arxiv.org/abs/2611.41237" target="_blank" rel="noopener noreferrer">Paper</a></div>
+      </div>
+    </article>
+<article class="paper-card" data-paper="worldide" data-category="multimodal">
+      <div class="paper-topline"><span class="venue">arXiv 2026</span><span class="paper-category">multimodal</span></div>
+      <button class="paper-image" type="button" data-expand aria-label="Enlarge WorldIDE">
+        <img src="assets/homepage/figures/worldide-arxiv.png" alt="WorldIDE: research overview" width="720" height="440" loading="lazy" decoding="async">
+        <span class="image-caption">Research overview</span><span class="expand-label">Explore</span>
+      </button>
+      <div class="paper-body"><p class="paper-short">WorldIDE</p>
+        <h3><a href="https://arxiv.org/abs/2611.41228" target="_blank" rel="noopener noreferrer">Supervise Relations, Not Answers: Relational State Identification for Spatial World Models</a></h3>
+        <p class="paper-authors"><strong>Yihao Hu</strong>, Pan Wang, Yitong Lin, Xianglong Zeng, Deyuan Liu, Mingda Wan, Hang Wang, Yongqi Tong, Wei Wu, Zhihao Wen</p>
+        <p class="paper-description">Learning reusable spatial state through source-grounded relational supervision and testing its consistency across queries and geometric readouts.</p>
+        <div class="paper-links"><a href="https://arxiv.org/abs/2611.41228" target="_blank" rel="noopener noreferrer">Paper</a></div>
+      </div>
+    </article>
+<article class="paper-card" data-paper="trajectory2gym" data-category="agents">
       <div class="paper-topline"><span class="venue">arXiv 2026</span><span class="paper-category">agents</span></div>
       <button class="paper-image" type="button" data-expand aria-label="Enlarge Trajectory2Gym">
         <img src="assets/homepage/figures/trajectory2gym-arxiv.webp" alt="Trajectory2Gym: research overview" width="720" height="440" loading="lazy" decoding="async">
@@ -136,7 +164,7 @@
       </div>
     </article>
 <article class="paper-card" data-paper="darc" data-category="agents">
-      <div class="paper-topline"><span class="venue">KDD 2026</span><span class="paper-category">agents</span></div>
+      <div class="paper-topline"><span class="venue">KDD 2027</span><span class="paper-category">agents</span></div>
       <button class="paper-image" type="button" data-expand aria-label="Enlarge DARC">
         <img src="assets/homepage/figures/darc-arxiv.webp" alt="DARC: research overview" width="720" height="440" loading="lazy" decoding="async">
         <span class="image-caption">Research overview</span><span class="expand-label">Explore</span>
@@ -242,16 +270,28 @@
       <div class="section-shell">
         <p class="deck-note">Scroll to explore <span>·</span> Click a figure for a closer look <span>·</span> * Equal contribution</p>
         <details class="all-publications" open>
-          <summary>All publications <span class="publication-count">18</span><span class="summary-toggle" aria-hidden="true">+</span></summary>
+          <summary>All publications <span class="publication-count">21</span><span class="summary-toggle" aria-hidden="true">+</span></summary>
           <div class="publication-toolbar js-only"><div class="publication-filters" role="group" aria-label="Filter publications by research area"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="agents" aria-pressed="false">Agents</button><button type="button" data-filter="multimodal" aria-pressed="false">Multimodal</button><button type="button" data-filter="vision" aria-pressed="false">Vision</button></div><label class="publication-search"><span class="sr-only">Search publications</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input type="search" placeholder="Find a paper…" autocomplete="off" aria-label="Search publications"></label></div>
-          <p class="search-status js-only" aria-live="polite">18 publications</p>
+          <p class="search-status js-only" aria-live="polite">21 publications</p>
           <div class="publication-list"><article class="publication-row" data-category="agents">
-          <p class="row-venue">arXiv 2026</p><div><h3><a href="https://arxiv.org/abs/2610.33568" target="_blank" rel="noopener noreferrer">Trajectory2Gym: Decision-Grounded Compositional Interaction Synthesis for Tool-Use Agents</a></h3>
-          <p class="row-authors"><strong>Yihao Hu</strong>, Zhihao Wen, Yitong Lin, Siyuan Lu, Pan Wang, Wei Wu, Jiang-Ming Yang, Tao Lin</p><div class="paper-links"><a href="https://arxiv.org/abs/2610.33568" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/yihaohu0118/Trajectory2Gym" target="_blank" rel="noopener noreferrer">Code</a><a href="https://yihaohu0118.github.io/Trajectory2Gym/" target="_blank" rel="noopener noreferrer">Project</a></div></div>
+          <p class="row-venue">KDD 2027</p><div><h3><a href="https://arxiv.org/abs/2608.11772" target="_blank" rel="noopener noreferrer">Diagnosis Before Recovery: Turning Agent Failures into Selective Self-Correction</a></h3>
+          <p class="row-authors">Pan Wang, <strong>Yihao Hu</strong>, Hang Wang, Zirui Lv, Xin Zhang, Jianshe Li, Jiang-Ming Yang, Wei Wu, Yongqi Tong</p><div class="paper-links"><a href="https://arxiv.org/abs/2608.11772" target="_blank" rel="noopener noreferrer">Paper</a></div></div>
         </article>
 <article class="publication-row" data-category="agents">
-          <p class="row-venue">KDD 2026</p><div><h3><a href="https://arxiv.org/abs/2608.11772" target="_blank" rel="noopener noreferrer">Diagnosis Before Recovery: Turning Agent Failures into Selective Self-Correction</a></h3>
-          <p class="row-authors">Pan Wang, <strong>Yihao Hu</strong>, Hang Wang, Zirui Lv, Xin Zhang, Jianshe Li, Jiang-Ming Yang, Wei Wu, Yongqi Tong</p><div class="paper-links"><a href="https://arxiv.org/abs/2608.11772" target="_blank" rel="noopener noreferrer">Paper</a></div></div>
+          <p class="row-venue">Preprints.org 2026</p><div><h3><a href="https://www.preprints.org/manuscript/202612.0550" target="_blank" rel="noopener noreferrer">From Heterogeneous Evidence to Reusable Procedures: A Survey of Agent Skill Synthesis</a></h3>
+          <p class="row-authors">Hang Wang, Yongqi Tong, Pan Wang, <strong>Yihao Hu</strong>, Choy Zhen Wen Marcus, Tan Li Hui Faith, Zhenyu Zhang, Kewei Fu, Xuejun Yu, Xin Zhang, Jianshe Li, Jiangming Yang, Wei Wu</p><div class="paper-links"><a href="https://www.preprints.org/manuscript/202612.0550" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/ant-intl/Awsome-Skill-Synthesis" target="_blank" rel="noopener noreferrer">Code</a></div></div>
+        </article>
+<article class="publication-row" data-category="multimodal">
+          <p class="row-venue">arXiv 2026</p><div><h3><a href="https://arxiv.org/abs/2611.41237" target="_blank" rel="noopener noreferrer">WorldCompiler: Learn What the View Shows, Execute How the World Changes</a></h3>
+          <p class="row-authors"><strong>Yihao Hu</strong>, Yitong Lin, Pan Wang, Deyuan Liu, Hang Wang, Xianglong Zeng, Mingda Wan, Yongqi Tong, Jiang-Ming Yang, Wei Wu, Zhihao Wen</p><div class="paper-links"><a href="https://arxiv.org/abs/2611.41237" target="_blank" rel="noopener noreferrer">Paper</a></div></div>
+        </article>
+<article class="publication-row" data-category="multimodal">
+          <p class="row-venue">arXiv 2026</p><div><h3><a href="https://arxiv.org/abs/2611.41228" target="_blank" rel="noopener noreferrer">Supervise Relations, Not Answers: Relational State Identification for Spatial World Models</a></h3>
+          <p class="row-authors"><strong>Yihao Hu</strong>, Pan Wang, Yitong Lin, Xianglong Zeng, Deyuan Liu, Mingda Wan, Hang Wang, Yongqi Tong, Wei Wu, Zhihao Wen</p><div class="paper-links"><a href="https://arxiv.org/abs/2611.41228" target="_blank" rel="noopener noreferrer">Paper</a></div></div>
+        </article>
+<article class="publication-row" data-category="agents">
+          <p class="row-venue">arXiv 2026</p><div><h3><a href="https://arxiv.org/abs/2610.33568" target="_blank" rel="noopener noreferrer">Trajectory2Gym: Decision-Grounded Compositional Interaction Synthesis for Tool-Use Agents</a></h3>
+          <p class="row-authors"><strong>Yihao Hu</strong>, Zhihao Wen, Yitong Lin, Siyuan Lu, Pan Wang, Wei Wu, Jiang-Ming Yang, Tao Lin</p><div class="paper-links"><a href="https://arxiv.org/abs/2610.33568" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/yihaohu0118/Trajectory2Gym" target="_blank" rel="noopener noreferrer">Code</a><a href="https://yihaohu0118.github.io/Trajectory2Gym/" target="_blank" rel="noopener noreferrer">Project</a></div></div>
         </article>
 <article class="publication-row" data-category="multimodal">
           <p class="row-venue">arXiv 2026</p><div><h3><a href="https://arxiv.org/abs/2610.34926" target="_blank" rel="noopener noreferrer">Supervising the Visible State: Separating Representation from View Selection in Streaming Video</a></h3>
@@ -309,13 +349,13 @@
           <p class="row-venue">Smart Agricultural Technology 2026</p><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S2772375526001395" target="_blank" rel="noopener noreferrer">SDE-DET: A Precision Network for Shatian Pomelo Detection in Complex Orchard Environments</a></h3>
           <p class="row-authors"><strong>Yihao Hu</strong>, P. Wang, X. Bai, S. Cai, H. Wang, H. Liu, A. Yang, X. Li, M. Ding, H. Liu, J. Yao</p><div class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S2772375526001395" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/yihaohu0118/SDE-DET" target="_blank" rel="noopener noreferrer">Code</a></div></div>
         </article>
+<article class="publication-row" data-category="vision">
+          <p class="row-venue">Journal of Agriculture and Food Research 2026</p><div><h3><a href="https://doi.org/10.1016/j.jafr.2026.103277" target="_blank" rel="noopener noreferrer">A Multi-Strategy Framework for Enhancing Shatian Pomelo Detection in Real-World Orchards</a></h3>
+          <p class="row-authors">Pan Wang, <strong>Yihao Hu</strong>, Xiaodong Bai, Jingchu Yang, Leyi Zhou, Aiping Yang, Xiangxiang Li, Meiping Ding, Jianguo Yao</p><div class="paper-links"><a href="https://doi.org/10.1016/j.jafr.2026.103277" target="_blank" rel="noopener noreferrer">Paper</a></div></div>
+        </article>
 <article class="publication-row" data-category="multimodal">
           <p class="row-venue">NeurIPS 2025</p><div><h3><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/75c2ec5f98d7b2f50ad68033d2c07086-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Counterfactual Evolution of Multimodal Datasets via Visual Programming</a></h3>
           <p class="row-authors">Minghe Gao, Zhongqi Yue, Wenjie Yan, <strong>Yihao Hu</strong>, Wei Ji, Siliang Tang, Jun Xiao, Tat-Seng Chua, Yueting Zhuang, Juncheng Li</p><div class="paper-links"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/75c2ec5f98d7b2f50ad68033d2c07086-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Paper</a></div></div>
-        </article>
-<article class="publication-row" data-category="vision">
-          <p class="row-venue">arXiv 2025</p><div><h3><a href="https://arxiv.org/abs/2510.09948" target="_blank" rel="noopener noreferrer">A Multi-Strategy Framework for Enhancing Shatian Pomelo Detection in Real-World Orchards</a></h3>
-          <p class="row-authors">Pan Wang, <strong>Yihao Hu</strong>, Xiaodong Bai, Jingchu Yang, Leyi Zhou, Aiping Yang, Xiangxiang Li, Meiping Ding, Jianguo Yao</p><div class="paper-links"><a href="https://arxiv.org/abs/2510.09948" target="_blank" rel="noopener noreferrer">Paper</a></div></div>
         </article></div>
           <p class="no-results" hidden>No papers found. Try another title or research area.</p>
         </details>

@@ -16,6 +16,34 @@
   ],
   "news": [
     {
+      "date": "2026.12",
+      "text": "Released our survey of agent skill synthesis, covering knowledge sources, synthesis operations, and continual skill evolution.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://www.preprints.org/manuscript/202612.0550"
+        },
+        {
+          "label": "Resources",
+          "url": "https://github.com/ant-intl/Awsome-Skill-Synthesis"
+        }
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "Released WorldCompiler and WorldIDE, studying persistent and relational world state for video understanding.",
+      "links": [
+        {
+          "label": "WorldCompiler",
+          "url": "https://arxiv.org/abs/2611.41237"
+        },
+        {
+          "label": "WorldIDE",
+          "url": "https://arxiv.org/abs/2611.41228"
+        }
+      ]
+    },
+    {
       "date": "2026.10",
       "text": "Released ViSS and ChronoReplay, exploring supervision and evidence access for streaming video intelligence.",
       "links": [
@@ -139,6 +167,49 @@
   ],
   "publications": [
     {
+      "id": "agent-skill-synthesis-survey",
+      "short": "Agent Skill Synthesis Survey",
+      "title": "From Heterogeneous Evidence to Reusable Procedures: A Survey of Agent Skill Synthesis",
+      "authors": "Hang Wang, Yongqi Tong, Pan Wang, Yihao Hu, Choy Zhen Wen Marcus, Tan Li Hui Faith, Zhenyu Zhang, Kewei Fu, Xuejun Yu, Xin Zhang, Jianshe Li, Jiangming Yang, Wei Wu",
+      "venue": "Preprints.org 2026",
+      "year": 2026,
+      "category": "agents",
+      "selected": false,
+      "description": "A lifecycle survey of agent skill synthesis from human supervision, external knowledge, and agent experience.",
+      "paper": "https://www.preprints.org/manuscript/202612.0550",
+      "code": "https://github.com/ant-intl/Awsome-Skill-Synthesis"
+    },
+    {
+      "id": "worldcompiler",
+      "short": "WorldCompiler",
+      "title": "WorldCompiler: Learn What the View Shows, Execute How the World Changes",
+      "authors": "Yihao Hu, Yitong Lin, Pan Wang, Deyuan Liu, Hang Wang, Xianglong Zeng, Mingda Wan, Yongqi Tong, Jiang-Ming Yang, Wei Wu, Zhihao Wen",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "category": "multimodal",
+      "selected": true,
+      "image": "assets/homepage/figures/worldcompiler-arxiv.png",
+      "description": "Separating visual perception from executable state updates to maintain persistent world state for streaming video understanding.",
+      "paper": "https://arxiv.org/abs/2611.41237",
+      "image_source": "https://arxiv.org/html/2611.41237v1",
+      "image_figure": 2
+    },
+    {
+      "id": "worldide",
+      "short": "WorldIDE",
+      "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
+      "authors": "Yihao Hu, Pan Wang, Yitong Lin, Xianglong Zeng, Deyuan Liu, Mingda Wan, Hang Wang, Yongqi Tong, Wei Wu, Zhihao Wen",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "category": "multimodal",
+      "selected": true,
+      "image": "assets/homepage/figures/worldide-arxiv.png",
+      "description": "Learning reusable spatial state through source-grounded relational supervision and testing its consistency across queries and geometric readouts.",
+      "paper": "https://arxiv.org/abs/2611.41228",
+      "image_source": "https://arxiv.org/html/2611.41228v1",
+      "image_figure": 2
+    },
+    {
       "id": "trajectory2gym",
       "short": "Trajectory2Gym",
       "title": "Trajectory2Gym: Decision-Grounded Compositional Interaction Synthesis for Tool-Use Agents",
@@ -160,8 +231,8 @@
       "short": "DARC",
       "title": "Diagnosis Before Recovery: Turning Agent Failures into Selective Self-Correction",
       "authors": "Pan Wang, Yihao Hu, Hang Wang, Zirui Lv, Xin Zhang, Jianshe Li, Jiang-Ming Yang, Wei Wu, Yongqi Tong",
-      "venue": "KDD 2026",
-      "year": 2026,
+      "venue": "KDD 2027",
+      "year": 2027,
       "category": "agents",
       "image": "assets/homepage/figures/darc-arxiv.webp",
       "paper": "https://arxiv.org/abs/2608.11772",
@@ -366,10 +437,10 @@
       "short": "REAS-Det",
       "title": "A Multi-Strategy Framework for Enhancing Shatian Pomelo Detection in Real-World Orchards",
       "authors": "Pan Wang, Yihao Hu, Xiaodong Bai, Jingchu Yang, Leyi Zhou, Aiping Yang, Xiangxiang Li, Meiping Ding, Jianguo Yao",
-      "venue": "arXiv 2025",
-      "year": 2025,
+      "venue": "Journal of Agriculture and Food Research 2026",
+      "year": 2026,
       "category": "vision",
-      "paper": "https://arxiv.org/abs/2510.09948"
+      "paper": "https://doi.org/10.1016/j.jafr.2026.103277"
     }
   ],
   "honors": [
@@ -404,5 +475,5 @@
       "date": "2025"
     }
   ],
-  "build_id": "20261121T052604Z-bf2fef65cb"
+  "build_id": "20261208T115032Z-papers-dec08"
 }

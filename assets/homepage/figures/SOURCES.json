@@ -151,5 +151,23 @@
     "pdf_sha256": "6c42ed2cfceb960b48991e9b2381af5d8d1b1bdce08efe70e2d9a926f22551d4",
     "image_sha256": "703f25825f0a6a5d7297e2e6fa6c9f91b8743577cfbd674f65cd46420c7660ac",
     "method": "Screenshot rendered directly from the arXiv PDF; lossless WebP, no redrawing."
+  },
+  {
+    "publication": "worldcompiler",
+    "image": "worldcompiler-arxiv.png",
+    "paper": "https://arxiv.org/abs/2611.41237",
+    "source": "https://arxiv.org/html/2611.41237v1/WorldCompiler-overall.png",
+    "figure": 2,
+    "image_sha256": "2fbf50e639ec9892dd8723f4f3a1595348f2a0e1ae7a9c19e77aba25d51a0274",
+    "method": "Original high-resolution figure asset served by arXiv HTML; no redrawing."
+  },
+  {
+    "publication": "worldide",
+    "image": "worldide-arxiv.png",
+    "paper": "https://arxiv.org/abs/2611.41228",
+    "source": "https://arxiv.org/html/2611.41228v1/WorldIDE-overall.png",
+    "figure": 2,
+    "image_sha256": "6f0ddf61358d2c3cb3148a2370ac5952de96e81d151dc3bae6b9638ac1598edf",
+    "method": "Original high-resolution figure asset served by arXiv HTML; no redrawing."
   }
 ]

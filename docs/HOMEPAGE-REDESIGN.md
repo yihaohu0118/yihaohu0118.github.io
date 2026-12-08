@@ -4,7 +4,7 @@ The redesign follows the dark, monochrome academic presentation of https://donah
 
 ## Preview and maintain
 
-Open `index.html` directly in a browser. There is no dependency installation or server requirement. Core content, contact links, and all 18 publications are prerendered and work without JavaScript. Theme switching, motion controls, badge interaction, gallery controls, publication dialogs, and search are progressive enhancements.
+Open `index.html` directly in a browser. There is no dependency installation or server requirement. Core content, contact links, and all 21 publications are prerendered and work without JavaScript. Theme switching, motion controls, badge interaction, gallery controls, publication dialogs, and search are progressive enhancements.
 
 Edit `content/profile.json` for academic metadata, `scripts/homepage.template.html` for prose and structure, and `assets/homepage/style.css` / `main.js` for presentation and behavior. From this redesign directory, run:
 
@@ -65,8 +65,8 @@ The launcher was used successfully for the initial publication. It exits immedia
 - Hainan University's shield is a lossless crop of the image embedded in its official website's logo SVG. Meituan and Ant Group use unmodified official website PNGs. Source pages, download URLs, preparation details, and checksums are in `assets/homepage/logos/SOURCES.json`. The Westlake logo is retained from the user's local research presentation dated 2026-11-12.
 - The profile uses an unmodified copy of the original homepage's `images/yihao_head.png`, retained locally as `assets/homepage/portrait.png`. Original repository images remain in place.
 - Scholarship and competition information comes from the existing homepage. Inconsistent class-rank figures in different source documents were omitted pending clarification.
-- DARC's conference label is **KDD 2026**, following the author's correction on 2026-11-21.
-- DARC appears as the second selected-publication card. The current biography and experience cards omit Alibaba · Amap at the author's request; the historical classic-page backup remains a snapshot of the original website.
+- DARC's conference label is **KDD 2027**, following the author's updated publication list on 2026-12-08.
+- DARC remains in the selected-publication cards. The current biography and experience cards omit Alibaba · Amap at the author's request; the historical classic-page backup remains a snapshot of the original website.
 
 ## Verification in the authoring environment
 
@@ -77,3 +77,11 @@ After execution permissions were updated, real Chrome browser checks covered bot
 The arXiv/official-logo update was checked in Chrome at 320, 390, 768, 1024, and 1440 pixel device widths. All four institution images and all nine selected-paper figures decoded successfully, the current page contains two experience cards and 18 publication rows, DARC is the second selected card with the KDD 2026 label, and its enlarged original figure closes with Escape. Desktop/mobile screenshots were reviewed, and source image checksums match both provenance manifests.
 
 Name canvases now paint the idle lettering immediately after each layout, including while off screen, and respond to window resize events. This prevents a cleared canvas from leaving the name blank or retaining desktop dimensions after a narrow-screen transition.
+
+## Publication update — 2026-12-08
+
+- Added WorldCompiler and WorldIDE as selected publications with their complete arXiv author lists and original Figure 2 assets.
+- Added the Agent Skill Synthesis survey, linking its Preprints.org manuscript and accompanying resource repository.
+- Updated DARC to KDD 2027 following the author's latest publication list, and REAS-Det to its published Journal of Agriculture and Food Research 2026 version.
+- The current homepage contains 21 publication rows and 11 selected cards. Earlier verification notes above describe the November version.
+- Preserved the existing visual design and previous publications; no citation metrics were added.
